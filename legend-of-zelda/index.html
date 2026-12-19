@@ -19,23 +19,6 @@
             <canvas id="loz-canvas" width="0" height="0" tabindex="0"></canvas>
         </div>
         <form class="game-controls">
-            <div class="form-row shortcuts">
-                <div>
-                    <label for="control-shortcuts" title="Une partie devant un niveau, avec tout ce que donnent les niveaux d'avant">Raccourcis</label>
-                    <select id="control-shortcuts">
-                        <option value="">Choisir un niveau…</option>
-                        <option value="1">Niveau 1</option>
-                        <option value="2">Niveau 2</option>
-                        <option value="3">Niveau 3</option>
-                        <option value="4">Niveau 4</option>
-                        <option value="5">Niveau 5</option>
-                        <option value="6">Niveau 6</option>
-                        <option value="7">Niveau 7</option>
-                        <option value="8">Niveau 8</option>
-                        <option value="9">Niveau 9</option>
-                    </select>
-                </div>
-            </div>
             <div class="form-row">
                 <div>
                     <input id="control-import-game" type="submit" value="Import">
@@ -77,6 +60,20 @@
                     <label for="control-volume">Volume</label><input id="control-volume" min="0" max="100" value="50" type="range">
                 </div>
             </div>
+            <details id="control-shortcuts" class="shortcuts">
+                <summary title="Une partie devant un niveau, avec tout ce que donnent les niveaux d'avant">Raccourcis</summary>
+                <div>
+                    <button type="button" value="1">Niveau 1</button>
+                    <button type="button" value="2">Niveau 2</button>
+                    <button type="button" value="3">Niveau 3</button>
+                    <button type="button" value="4">Niveau 4</button>
+                    <button type="button" value="5">Niveau 5</button>
+                    <button type="button" value="6">Niveau 6</button>
+                    <button type="button" value="7">Niveau 7</button>
+                    <button type="button" value="8">Niveau 8</button>
+                    <button type="button" value="9">Niveau 9</button>
+                </div>
+            </details>
             <details class="key-bindings">
                 <summary>Controls</summary>
                 <div id="control-key-bindings"></div>
@@ -123,7 +120,7 @@
                 </div>
             </details>
         </form>
-		<script src="./build/index.js?v=81ce689"></script>
-		<script src="./build/game.js?v=81ce689"></script>
+		<script src="./build/index.js?v=2b947c7"></script>
+		<script src="./build/game.js?v=2b947c7"></script>
     </body>
 </html>
