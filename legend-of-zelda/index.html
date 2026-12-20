@@ -78,6 +78,15 @@
                 <summary title="Pour la partie en cours">Items</summary>
                 <fieldset id="control-items" disabled>
                     <button type="button" value="all" class="all">Give all items</button>
+                    <div class="amount">
+                        <label for="control-rupees">Rubis</label><input id="control-rupees" name="rupees" type="number" min="0" max="255"><button type="button">Valider</button>
+                    </div>
+                    <div class="amount">
+                        <label for="control-keys">Clés</label><input id="control-keys" name="keys" type="number" min="0" max="255"><button type="button">Valider</button>
+                    </div>
+                    <div class="amount">
+                        <label for="control-bombs">Bombes</label><input id="control-bombs" name="bombs" type="number" min="0" max="16"><button type="button">Valider</button>
+                    </div>
                     <button type="button" value="wooden_sword">Épée en bois</button>
                     <button type="button" value="white_sword">Épée blanche</button>
                     <button type="button" value="magical_sword">Épée magique</button>
@@ -130,21 +139,6 @@
                         <label for="control-blocking-zones-color">Blocking zones color</label><input id="control-blocking-zones-color" type="color" value="#ff0000">
                     </div>
                 </div>
-                <div class="form-row link-inventory">
-                    <div>
-                        <label for="control-rupees">Set rupees</label><input id="control-rupees" type="number" min="0" max="255"><input id="control-rupees-submit" type="submit" value="Validate">
-                    </div>
-                </div>
-                <div class="form-row link-inventory">
-                    <div>
-                        <label for="control-keys">Set keys</label><input id="control-keys" type="number" min="0" max="255"><input id="control-keys-submit" type="submit" value="Validate">
-                    </div>
-                </div>
-                <div class="form-row link-inventory">
-                    <div>
-                        <label for="control-bombs">Set bombs</label><input id="control-bombs" type="number" min="0" max="16"><input id="control-bombs-submit" type="submit" value="Validate">
-                    </div>
-                </div>
                 <div class="form-row">
                     <div>
                         <input id="control-convert-file-to-loz" type="submit" value="Convert to LOZ">
@@ -152,7 +146,7 @@
                 </div>
             </details>
         </form>
-		<script src="./build/index.js?v=a64b7fd"></script>
-		<script src="./build/game.js?v=a64b7fd"></script>
+		<script src="./build/index.js?v=84ee6e6"></script>
+		<script src="./build/game.js?v=84ee6e6"></script>
     </body>
 </html>
