@@ -31,7 +31,7 @@
                         <a href="#toggleBlock">Toggle block</a>
                     </div>
                 </div>
-                <div class="menu dropdown">
+                <div id="map-selector-menu" class="menu dropdown">
                     <a class="caption">World</a>
                     <div class="dropdown-content">
                         <a href="#displayWorld">World</a>
@@ -82,9 +82,6 @@
                                     <label for="extcharacterra-select">Sprite</label>
                                     <select name="character-select">
                                         <option value=""></option>
-                                        <option value="misc_old_man">misc_old_man</option>
-                                        <option value="misc_old_woman">misc_old_woman</option>
-                                        <option value="misc_merchant">misc_merchant</option>
                                     </select>
                                   </div>
                                 </div>
@@ -105,7 +102,7 @@
                                 <div class="fx-grow">
                                   <div class="d-flex fx-column">
                                       <label for="character-text-input">Text</label>
-                                      <input type="text" name="character-text-input">
+                                      <textarea rows="3" name="character-text-input"></textarea>
                                   </div>
                                 </div>
                               </div>
@@ -144,44 +141,6 @@
                                   <label for="item-select">Item</label>
                                   <select name="item-select">
                                       <option value=""></option>
-                                      <option value="item_wooden_sword">item_wooden_sword</option>
-                                      <option value="item_white_sword">item_white_sword</option>
-                                      <option value="item_magical_sword">item_magical_sword</option>
-                                      <option value="item_magical_shield">item_magical_shield</option>
-                                      <option value="item_wooden_boomerang">item_wooden_boomerang</option>
-                                      <option value="item_magical_boomerang">item_magical_boomerang</option>
-                                      <option value="item_bomb">item_bomb</option>
-                                      <option value="item_green_bow">item_green_bow</option>
-                                      <option value="item_blue_bow">item_blue_bow</option>
-                                      <option value="item_red_bow">item_red_bow</option>
-                                      <option value="item_wooden_arrow">item_wooden_arrow</option>
-                                      <option value="item_silver_arrow">item_silver_arrow</option>
-                                      <option value="item_blue_candle">item_blue_candle</option>
-                                      <option value="item_red_candle">item_red_candle</option>
-                                      <option value="item_whistle">item_whistle</option>
-                                      <option value="item_letter">item_letter</option>
-                                      <option value="item_blue_medicine">item_blue_medicine</option>
-                                      <option value="item_red_medicine">item_red_medicine</option>
-                                      <option value="item_wand">item_wand</option>
-                                      <option value="item_green_raft">item_green_raft</option>
-                                      <option value="item_silver_raft">item_silver_raft</option>
-                                      <option value="item_red_raft">item_red_raft</option>
-                                      <option value="item_book_of_magic">item_book_of_magic</option>
-                                      <option value="item_blue_ring">item_blue_ring</option>
-                                      <option value="item_red_ring">item_red_ring</option>
-                                      <option value="item_ladder">item_ladder</option>
-                                      <option value="item_magical_key">item_magical_key</option>
-                                      <option value="item_power_bracelet">item_power_bracelet</option>
-                                      <option value="item_rupee">item_rupee</option>
-                                      <option value="item_five_rupees">item_five_rupees</option>
-                                      <option value="item_heart">item_heart</option>
-                                      <option value="item_heart_container">item_heart_container</option>
-                                      <option value="item_clock">item_clock</option>
-                                      <option value="item_key">item_key</option>
-                                      <option value="item_dungeon_map">item_dungeon_map</option>
-                                      <option value="item_five_rupees">item_five_rupees</option>
-                                      <option value="item_dungeon_compass">item_dungeon_compass</option>
-                                      <option value="item_triforce_fragment">item_triforce_fragment</option>
                                   </select>
                                 </div>
                               </div>
@@ -222,8 +181,6 @@
                                   <label for="extra-select">Sprite</label>
                                   <select name="extra-select">
                                       <option value=""></option>
-                                      <option value="misc_bomb_blow">misc_bomb_blow</option>
-                                      <option value="misc_flamme">misc_flamme</option>
                                   </select>
                                 </div>
                               </div>
@@ -248,7 +205,7 @@
                           </div>
                         </div>
                         <div class="d-flex fx-column m-4 p-4 border-grey-1 b-white section">
-                          <div class="h-20">Enemies <button id="add-enemy" data-max="4">Add</button></div>
+                          <div class="h-20">Enemies <button id="add-enemy" data-max="10">Add</button></div>
                           <div class="d-flex fx-row">
                             <div class="fx-grow">
                               <div class="d-flex fx-column">
@@ -267,29 +224,13 @@
                                   <label for="enemy-select">Enemy</label>
                                   <select name="enemy-select">
                                       <option value=""></option>
-                                      <option value="octorok_red">octorok_red</option>
-                                      <option value="octorok_red_fast">octorok_red_fast</option>
-                                      <option value="octorok_blue">octorok_blue</option>
-                                      <option value="octorok_blue_fast">octorok_blue_fast</option>
-                                      <option value="lynel_blue">lynel_blue</option>
-                                      <option value="lynel_red">lynel_red</option>
-                                      <option value="moblin_blue">moblin_blue</option>
-                                      <option value="moblin_red">moblin_red</option>
-                                      <option value="tektite_blue">tektite_blue</option>
-                                      <option value="tektite_red">tektite_red</option>
-                                      <option value="leever_blue">leever_blue</option>
-                                      <option value="leever_red">leever_red</option>
-                                      <option value="peahat">peahat</option>
-                                      <option value="zora">zora</option>
-                                      <option value="boulder">boulder</option>
-                                      <option value="ghini">ghini</option>
                                   </select>
                                 </div>
                               </div>
                               <div class="fx-grow">
                                 <div class="d-flex fx-column">
                                     <label for="enemy-count-input">Count</label>
-                                    <input type="number" step="1" min="1" max="8" value="1" name="enemy-count-input">
+                                    <input type="number" step="1" min="1" max="10" value="1" name="enemy-count-input">
                                 </div>
                               </div>
                               <div class="fx-grow">
@@ -429,7 +370,7 @@
                 </div>
             </div>
         </div>
-		<script src="./build/index.js?v=c33baf2"></script>
-		<script src="./build/editor.js?v=c33baf2"></script>
+		<script src="./build/index.js?v=645b4fa"></script>
+		<script src="./build/editor.js?v=645b4fa"></script>
     </body>
 </html>
