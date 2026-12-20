@@ -60,8 +60,8 @@
                     <label for="control-volume">Volume</label><input id="control-volume" min="0" max="100" value="50" type="range">
                 </div>
             </div>
-            <details id="control-shortcuts" class="shortcuts">
-                <summary title="Une partie devant un niveau, avec tout ce que donnent les niveaux d'avant">Raccourcis</summary>
+            <details id="control-shortcuts" class="button-menu levels">
+                <summary title="Une partie devant un niveau, avec tout ce que donnent les niveaux d'avant">Téléportation</summary>
                 <div>
                     <button type="button" value="1">Niveau 1</button>
                     <button type="button" value="2">Niveau 2</button>
@@ -73,6 +73,43 @@
                     <button type="button" value="8">Niveau 8</button>
                     <button type="button" value="9">Niveau 9</button>
                 </div>
+            </details>
+            <details class="button-menu">
+                <summary title="Pour la partie en cours">Items</summary>
+                <fieldset id="control-items" disabled>
+                    <button type="button" value="all" class="all">Give all items</button>
+                    <button type="button" value="wooden_sword">Épée en bois</button>
+                    <button type="button" value="white_sword">Épée blanche</button>
+                    <button type="button" value="magical_sword">Épée magique</button>
+                    <button type="button" value="magical_shield">Bouclier magique</button>
+                    <button type="button" value="wooden_boomerang">Boomerang</button>
+                    <button type="button" value="magical_boomerang">Boomerang magique</button>
+                    <button type="button" value="green_bow">Arc</button>
+                    <button type="button" value="wand">Baguette</button>
+                    <button type="button" value="wooden_arrow">Flèches</button>
+                    <button type="button" value="silver_arrow">Flèches d'argent</button>
+                    <button type="button" value="blue_candle">Bougie bleue</button>
+                    <button type="button" value="red_candle">Bougie rouge</button>
+                    <button type="button" value="blue_ring">Anneau bleu</button>
+                    <button type="button" value="red_ring">Anneau rouge</button>
+                    <button type="button" value="blue_medicine">Potion bleue</button>
+                    <button type="button" value="red_medicine">Potion rouge</button>
+                    <button type="button" value="whistle">Flûte</button>
+                    <button type="button" value="bait">Appât</button>
+                    <button type="button" value="letter">Lettre</button>
+                    <button type="button" value="book_of_magic">Livre de magie</button>
+                    <button type="button" value="green_raft">Radeau</button>
+                    <button type="button" value="ladder">Échelle</button>
+                    <button type="button" value="power_bracelet">Bracelet de force</button>
+                    <button type="button" value="magical_key">Clé magique</button>
+                    <button type="button" value="key">Clé</button>
+                    <button type="button" value="bomb">4 bombes</button>
+                    <button type="button" value="dungeon_map" title="Du niveau où est Link, ou de tous depuis la surface">Carte</button>
+                    <button type="button" value="dungeon_compass" title="Du niveau où est Link, ou de tous depuis la surface">Boussole</button>
+                    <button type="button" value="triforce_fragment" title="Le premier qui manque">Fragment de Triforce</button>
+                    <button type="button" value="heart_container">Réceptacle de cœur</button>
+                    <button type="button" value="clock" title="Immobilise les ennemis de l'écran">Horloge</button>
+                </fieldset>
             </details>
             <details class="key-bindings">
                 <summary>Controls</summary>
@@ -108,11 +145,6 @@
                         <label for="control-bombs">Set bombs</label><input id="control-bombs" type="number" min="0" max="16"><input id="control-bombs-submit" type="submit" value="Validate">
                     </div>
                 </div>
-                <div class="form-row link-inventory">
-                    <div>
-                        <input id="control-all-items" type="submit" value="Give all items">
-                    </div>
-                </div>
                 <div class="form-row">
                     <div>
                         <input id="control-convert-file-to-loz" type="submit" value="Convert to LOZ">
@@ -120,7 +152,7 @@
                 </div>
             </details>
         </form>
-		<script src="./build/index.js?v=11fe20d"></script>
-		<script src="./build/game.js?v=11fe20d"></script>
+		<script src="./build/index.js?v=a64b7fd"></script>
+		<script src="./build/game.js?v=a64b7fd"></script>
     </body>
 </html>
