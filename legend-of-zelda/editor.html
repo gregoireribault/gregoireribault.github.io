@@ -30,6 +30,7 @@
                         <a href="#exportWorld (JSON)" style="display: none;">Export world (JSON)</a>
                         <a href="#exportWorld (LOZ)">Export game</a>
                         <a href="#play">Play selected screen</a>
+                        <a href="#check" title="Lists what would go wrong in the game: a click on a problem shows where it is">Check the game</a>
                         <a href="#toggleBlock">Toggle block</a>
                     </div>
                 </div>
@@ -507,11 +508,15 @@
                     </div>
                     <div class="panel-body">
                         <canvas width="0" height="0"></canvas>
+                        <div id="check-list" class="b-white border-grey-1 hidden">
+                            <div class="d-flex fx-row"><span class="check-title fx-grow"></span><button class="check-close">Close</button></div>
+                            <div class="check-problems d-flex fx-column"></div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
-		<script src="./build/index.js?v=c255917"></script>
-		<script src="./build/editor.js?v=c255917"></script>
+		<script src="./build/index.js?v=d22d744"></script>
+		<script src="./build/editor.js?v=d22d744"></script>
     </body>
 </html>
