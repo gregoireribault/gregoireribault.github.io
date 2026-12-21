@@ -136,6 +136,9 @@
                             <div class="fx-grow"><div class="d-flex fx-column"><label title="In NES pixels, from the top of the room (0 to 160)">Y</label><input type="number" step="1" min="0" max="160" name="room-item-y"></div></div>
                           </div>
                           <div class="d-flex fx-row">
+                            <div class="fx-grow"><div class="d-flex fx-column"><label title="Carried: by the first enemy, a stalfos, a gibdo or a like like, and left where it dies. Once the room is cleared: the event of the room becomes 7">Item shows</label><select name="room-item-appearance"><option value="start">at its place</option><option value="carried">carried by the first enemy</option><option value="cleared">once the room is cleared</option></select></div></div>
+                          </div>
+                          <div class="d-flex fx-row">
                             <div class="fx-grow"><div class="d-flex fx-column"><label title="Heard coming into this room while the boss lives">Boss scream</label><select name="room-scream"></select></div></div>
                             <div class="fx-grow"><div class="d-flex fx-column"><label title="Statues that spit fireballs">Statues</label><select name="room-statues"></select></div></div>
                           </div>
@@ -420,6 +423,10 @@
                                     <input type="number" step="1" min="0" name="secret-block-column-input">
                                     <label for="secret-block-line-input">Pushed tile line</label>
                                     <input type="number" step="1" min="0" name="secret-block-line-input">
+                                    <div id="secret-item" class="d-flex fx-column">
+                                    <label for="secret-item-input" title="Shown where the statue was, once; the power bracelet in 4,2">Item under the statue</label>
+                                    <select name="secret-item-input"></select>
+                                    </div>
                                     <button id="pick-pushed-tile" title="Then click the tile of this screen Link pushes up or down to open the entrance">Pick the pushed tile</button>
                                 </div>
                             </div>
@@ -517,7 +524,7 @@
                 </div>
             </div>
         </div>
-		<script src="./build/index.js?v=9a7887d"></script>
-		<script src="./build/editor.js?v=9a7887d"></script>
+		<script src="./build/index.js?v=617dc71"></script>
+		<script src="./build/editor.js?v=617dc71"></script>
     </body>
 </html>
