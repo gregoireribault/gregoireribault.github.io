@@ -80,6 +80,10 @@
                     <div class="panel-header draggable">
                         <h2>Selected Map</h2>
                     </div>
+                    <div id="empty-square" class="panel-body hidden">
+                        <div class="m-4">Empty square <span></span> of the level</div>
+                        <button id="add-room" title="Walled all around; a door of a room next to it that leads there is answered">Add a room here</button>
+                    </div>
                     <div class="panel-body hidden">
                         <canvas class="mv-4" width="0" height="0"></canvas>
                         <button id="play-map" title="In another tab, Link on the tile selected">Play this screen</button>
@@ -131,6 +135,11 @@
                             <div class="fx-grow"><div class="d-flex fx-column"><label>Tile line</label><input type="number" step="1" min="0" max="10" name="room-exit-tile-line"></div></div>
                             <label title="Link comes out standing, not up the stairs"><input type="checkbox" name="room-exit-standing"> Standing</label>
                           </div>
+                          <div class="d-flex fx-row">
+                            <button id="move-room" title="Then click on an empty square of the level">Move this room</button>
+                            <button id="delete-room" title="The doors that led to it become walls">Delete this room</button>
+                          </div>
+                          <div id="moving-room" class="hidden">Click on an empty square of the level (Escape: cancel)</div>
                         </div>
                         <div class="d-flex fx-column m-4 p-4 border-grey-1 b-white section">
                           <div class="h-20">Character <button id="add-character" data-max="1">Add</button></div>
@@ -430,7 +439,7 @@
                 </div>
             </div>
         </div>
-		<script src="./build/index.js?v=2168591"></script>
-		<script src="./build/editor.js?v=2168591"></script>
+		<script src="./build/index.js?v=632fb94"></script>
+		<script src="./build/editor.js?v=632fb94"></script>
     </body>
 </html>
