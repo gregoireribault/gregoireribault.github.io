@@ -83,6 +83,55 @@
                     <div class="panel-body hidden">
                         <canvas class="mv-4" width="0" height="0"></canvas>
                         <button id="play-map" title="In another tab, Link on the tile selected">Play this screen</button>
+                        <div id="room-section" class="d-flex fx-column m-4 p-4 border-grey-1 b-white section hidden">
+                          <div class="h-20">Room</div>
+                          <div class="d-flex fx-row">
+                            <div class="fx-grow"><div class="d-flex fx-column"><label>North door</label><select name="room-door-north" data-side="north"></select></div></div>
+                            <div class="fx-grow"><div class="d-flex fx-column"><label>South door</label><select name="room-door-south" data-side="south"></select></div></div>
+                          </div>
+                          <div class="d-flex fx-row">
+                            <div class="fx-grow"><div class="d-flex fx-column"><label>West door</label><select name="room-door-west" data-side="west"></select></div></div>
+                            <div class="fx-grow"><div class="d-flex fx-column"><label>East door</label><select name="room-door-east" data-side="east"></select></div></div>
+                          </div>
+                          <div class="d-flex fx-row">
+                            <div class="fx-grow"><div class="d-flex fx-column"><label title="What opens the shutters">Event</label><select name="room-event"></select></div></div>
+                          </div>
+                          <div class="d-flex fx-row">
+                            <label title="The first block of the middle line can be pushed, once the room is cleared"><input type="checkbox" name="room-block"> Block to push</label>
+                            <label title="Lit by the candle"><input type="checkbox" name="room-dark"> Dark</label>
+                          </div>
+                          <div class="d-flex fx-row">
+                            <div class="fx-grow"><div class="d-flex fx-column"><label>Item</label><select name="room-item"></select></div></div>
+                            <div class="fx-grow"><div class="d-flex fx-column"><label title="In NES pixels, from the left of the room (0 to 240)">X</label><input type="number" step="1" min="0" max="240" name="room-item-x"></div></div>
+                            <div class="fx-grow"><div class="d-flex fx-column"><label title="In NES pixels, from the top of the room (0 to 160)">Y</label><input type="number" step="1" min="0" max="160" name="room-item-y"></div></div>
+                          </div>
+                          <div class="d-flex fx-row">
+                            <div class="fx-grow"><div class="d-flex fx-column"><label title="Heard coming into this room while the boss lives">Boss scream</label><select name="room-scream"></select></div></div>
+                            <div class="fx-grow"><div class="d-flex fx-column"><label title="Statues that spit fireballs">Statues</label><select name="room-statues"></select></div></div>
+                          </div>
+                          <div class="d-flex fx-row">
+                            <label title="The room of the boss of the level: the screams stop when it dies"><input type="checkbox" name="room-boss"> Boss</label>
+                            <label title="Shown on the map of the level by the compass"><input type="checkbox" name="room-triforce"> Triforce on the map</label>
+                            <label title="Not drawn on the map of the level"><input type="checkbox" name="room-off-map"> Off the map</label>
+                          </div>
+                          <div class="d-flex fx-row">
+                            <label title="The old man of the level 9 entrance: gone with the 8 pieces"><input type="checkbox" name="room-triforce-guard"> Triforce guard</label>
+                            <label title="The Goriya wants food (the bait)"><input type="checkbox" name="room-hungry-goriya"> Hungry Goriya</label>
+                          </div>
+                          <div class="d-flex fx-row">
+                            <div class="fx-grow"><div class="d-flex fx-column"><label title="The old man sells more bombs for that many rupees">More bombs price</label><input type="number" step="1" min="0" name="room-more-bombs"></div></div>
+                          </div>
+                          <div class="d-flex fx-row">
+                            <label title="Link comes in by its south door; one room by level"><input type="checkbox" name="room-entrance"> Entrance of the level</label>
+                          </div>
+                          <div id="room-exit" class="d-flex fx-row">
+                            <div class="fx-grow"><div class="d-flex fx-column"><label title="The screen of the surface Link goes out to">Exit column</label><input type="number" step="1" min="0" name="room-exit-column"></div></div>
+                            <div class="fx-grow"><div class="d-flex fx-column"><label>Line</label><input type="number" step="1" min="0" name="room-exit-line"></div></div>
+                            <div class="fx-grow"><div class="d-flex fx-column"><label title="The tile of that screen">Tile column</label><input type="number" step="1" min="0" max="15" name="room-exit-tile-column"></div></div>
+                            <div class="fx-grow"><div class="d-flex fx-column"><label>Tile line</label><input type="number" step="1" min="0" max="10" name="room-exit-tile-line"></div></div>
+                            <label title="Link comes out standing, not up the stairs"><input type="checkbox" name="room-exit-standing"> Standing</label>
+                          </div>
+                        </div>
                         <div class="d-flex fx-column m-4 p-4 border-grey-1 b-white section">
                           <div class="h-20">Character <button id="add-character" data-max="1">Add</button></div>
                           <div id="character-list" class="list">
@@ -381,7 +430,7 @@
                 </div>
             </div>
         </div>
-		<script src="./build/index.js?v=733e0d8"></script>
-		<script src="./build/editor.js?v=733e0d8"></script>
+		<script src="./build/index.js?v=2168591"></script>
+		<script src="./build/editor.js?v=2168591"></script>
     </body>
 </html>
