@@ -89,6 +89,29 @@
                     <div class="panel-body hidden">
                         <canvas class="mv-4" width="0" height="0"></canvas>
                         <button id="play-map" title="In another tab, Link on the tile selected">Play this screen</button>
+                        <div id="ways-in" class="d-flex fx-column m-4 p-4 border-grey-1 b-white section hidden">
+                          <div class="h-20" title="The tiles of other screens that lead here: click one to go there">Ways in</div>
+                          <div class="d-flex fx-row fx-wrap"></div>
+                        </div>
+                        <div id="lost-section" class="d-flex fx-column m-4 p-4 border-grey-1 b-white section hidden">
+                          <div class="h-20" title="Left by these sides in order, Link comes back on the screen until the last one; any other side starts again, but the way out">Lost screen <input type="checkbox" name="lost-enabled"></div>
+                          <div id="lost-ways" class="hidden">
+                          <div class="d-flex fx-row fx-wrap">
+                            <select name="lost-way-0"><option value=""></option><option value="north">north</option><option value="south">south</option><option value="west">west</option><option value="east">east</option></select>
+                            <select name="lost-way-1"><option value=""></option><option value="north">north</option><option value="south">south</option><option value="west">west</option><option value="east">east</option></select>
+                            <select name="lost-way-2"><option value=""></option><option value="north">north</option><option value="south">south</option><option value="west">west</option><option value="east">east</option></select>
+                            <select name="lost-way-3"><option value=""></option><option value="north">north</option><option value="south">south</option><option value="west">west</option><option value="east">east</option></select>
+                            <select name="lost-way-4"><option value=""></option><option value="north">north</option><option value="south">south</option><option value="west">west</option><option value="east">east</option></select>
+                            <select name="lost-way-5"><option value=""></option><option value="north">north</option><option value="south">south</option><option value="west">west</option><option value="east">east</option></select>
+                            <select name="lost-way-6"><option value=""></option><option value="north">north</option><option value="south">south</option><option value="west">west</option><option value="east">east</option></select>
+                            <select name="lost-way-7"><option value=""></option><option value="north">north</option><option value="south">south</option><option value="west">west</option><option value="east">east</option></select>
+                          </div>
+                          <div class="d-flex fx-column">
+                            <label for="lost-out">Way out (left as any screen)</label>
+                            <select name="lost-out"><option value=""></option><option value="north">north</option><option value="south">south</option><option value="west">west</option><option value="east">east</option></select>
+                          </div>
+                          </div>
+                        </div>
                         <div id="room-section" class="d-flex fx-column m-4 p-4 border-grey-1 b-white section hidden">
                           <div class="h-20">Room</div>
                           <div class="d-flex fx-row">
@@ -264,6 +287,18 @@
                                 </div>
                                 <div class="fx-grow">
                                   <div class="d-flex fx-column">
+                                      <label for="item-rupees-input" title="The rupees Link is given (a cave of the secret)">Rupees</label>
+                                      <input type="number" step="1" min="0" name="item-rupees-input">
+                                  </div>
+                                </div>
+                                <div class="fx-grow">
+                                  <div class="d-flex fx-column">
+                                      <label for="item-text-input" title="What the old man says once paid (pay to talk)">Answer</label>
+                                      <textarea rows="2" name="item-text-input"></textarea>
+                                  </div>
+                                </div>
+                                <div class="fx-grow">
+                                  <div class="d-flex fx-column">
                                     <button class="mt-16" name="item-remove">Remove</button>
                                   </div>
                                 </div>
@@ -377,17 +412,24 @@
                                         <option value="armos">armos</option>
                                         <option value="whistle">whistle (lake)</option>
                                     </select>
-                                    <label for="secret-sprite-input">Revealed sprite</label>
-                                    <input type="text" name="secret-sprite-input" placeholder="cavern">
+                                    <label for="secret-sprite-input" title="What the tile becomes once the entrance is found">Revealed sprite</label>
+                                    <select name="secret-sprite-input"></select>
                                     <label for="secret-block-column-input">Pushed tile column</label>
                                     <input type="number" step="1" min="0" name="secret-block-column-input">
                                     <label for="secret-block-line-input">Pushed tile line</label>
                                     <input type="number" step="1" min="0" name="secret-block-line-input">
+                                    <button id="pick-pushed-tile" title="Then click the tile of this screen Link pushes up or down to open the entrance">Pick the pushed tile</button>
                                 </div>
                             </div>
                         </div>
                         <div class="d-flex fx-column m-4 p-4 border-grey-1 b-white section">
                             <div class="h-20">Transition <input type="checkbox" name="transition-enabled" data-target="transition-section"></div>
+                            <div class="d-flex fx-row fx-wrap">
+                                <button id="pick-target" title="Then click, in any map, the tile where Link arrives (the map selector shows the others)">Pick the target</button>
+                                <button id="go-target" title="Show the tile this one leads to">Go there</button>
+                                <button id="go-back" class="hidden" title="Back to the tile you came from">Back</button>
+                            </div>
+                            <div id="picking-hint" class="m-4 hidden">Click a tile in a map (Escape: cancel)</div>
                             <div id="transition-section" class="d-flex fx-row hidden">
                                 <div class="fx-grow">
                                     <div class="transition-caption">Start</div>
@@ -469,7 +511,7 @@
                 </div>
             </div>
         </div>
-		<script src="./build/index.js?v=2f1afb7"></script>
-		<script src="./build/editor.js?v=2f1afb7"></script>
+		<script src="./build/index.js?v=c255917"></script>
+		<script src="./build/editor.js?v=c255917"></script>
     </body>
 </html>
