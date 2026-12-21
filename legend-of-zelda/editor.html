@@ -20,14 +20,16 @@
     <body>
         <div id="panels-container" class="panel">
             <div class="panel-header draggable">
-                <div class="menu dropdown">
+                <div id="general-menu" class="menu dropdown">
                     <a class="caption empty"></a>
                     <div class="dropdown-content">
                         <a href="#importWorld (JSON)" style="display: none;">Import world (JSON)</a>
                         <a href="#importDefaultWorld (LOZ)">Import default game</a>
                         <a href="#importWorld (LOZ)">Import game</a>
+                        <a href="#newGame">New empty game</a>
                         <a href="#exportWorld (JSON)" style="display: none;">Export world (JSON)</a>
                         <a href="#exportWorld (LOZ)">Export game</a>
+                        <a href="#play">Play selected screen</a>
                         <a href="#toggleBlock">Toggle block</a>
                     </div>
                 </div>
@@ -45,6 +47,14 @@
                         <a href="#displayLevel7">Level 7</a>
                         <a href="#displayLevel8">Level 8</a>
                         <a href="#displayLevel9">Level 9</a>
+                    </div>
+                </div>
+                <div id="tool-menu" class="menu dropdown">
+                    <a class="caption">Pencil</a>
+                    <div class="dropdown-content">
+                        <a href="#toolPencil" title="Paints the tile chosen in the palette">Pencil</a>
+                        <a href="#toolFill" title="Paints the tiles next to each other that are the same">Fill</a>
+                        <a href="#toolSelect" title="A rectangle to copy (Ctrl+C), pasted under the mouse (Ctrl+V); a whole screen also gives what it holds">Select</a>
                     </div>
                 </div>
                 <div class="tool-descriptor">
@@ -72,6 +82,7 @@
                     </div>
                     <div class="panel-body hidden">
                         <canvas class="mv-4" width="0" height="0"></canvas>
+                        <button id="play-map" title="In another tab, Link on the tile selected">Play this screen</button>
                         <div class="d-flex fx-column m-4 p-4 border-grey-1 b-white section">
                           <div class="h-20">Character <button id="add-character" data-max="1">Add</button></div>
                           <div id="character-list" class="list">
@@ -370,7 +381,7 @@
                 </div>
             </div>
         </div>
-		<script src="./build/index.js?v=645b4fa"></script>
-		<script src="./build/editor.js?v=645b4fa"></script>
+		<script src="./build/index.js?v=9b85555"></script>
+		<script src="./build/editor.js?v=9b85555"></script>
     </body>
 </html>
