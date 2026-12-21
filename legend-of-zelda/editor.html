@@ -83,6 +83,8 @@
                     <div id="empty-square" class="panel-body hidden">
                         <div class="m-4">Empty square <span></span> of the level</div>
                         <button id="add-room" title="Walled all around; a door of a room next to it that leads there is answered">Add a room here</button>
+                        <button id="add-item-room" title="A cellar seen from the side, with an item on a ledge; then choose the room whose stairs lead there">Add an item room</button>
+                        <button id="add-passage" title="A cellar seen from the side, between the stairs of two rooms">Add a passage</button>
                     </div>
                     <div class="panel-body hidden">
                         <canvas class="mv-4" width="0" height="0"></canvas>
@@ -135,11 +137,39 @@
                             <div class="fx-grow"><div class="d-flex fx-column"><label>Tile line</label><input type="number" step="1" min="0" max="10" name="room-exit-tile-line"></div></div>
                             <label title="Link comes out standing, not up the stairs"><input type="checkbox" name="room-exit-standing"> Standing</label>
                           </div>
+                          <div id="room-stairs" class="d-flex fx-column hidden">
+                            <div>Stairs down to the cellar <span></span> <button id="show-cellar">Show the cellar</button></div>
+                            <div class="d-flex fx-row">
+                              <div class="fx-grow"><div class="d-flex fx-column"><label title="The tile of the stairs in the room">Stairs column</label><input type="number" step="1" min="2" max="13" name="room-stairs-column"></div></div>
+                              <div class="fx-grow"><div class="d-flex fx-column"><label>Stairs line</label><input type="number" step="1" min="2" max="8" name="room-stairs-line"></div></div>
+                            </div>
+                            <label title="They show on the tile 13,2 once the block is pushed (event: block pushed: stairs)"><input type="checkbox" name="room-stairs-hidden"> Hidden until the block is pushed</label>
+                          </div>
                           <div class="d-flex fx-row">
                             <button id="move-room" title="Then click on an empty square of the level">Move this room</button>
                             <button id="delete-room" title="The doors that led to it become walls">Delete this room</button>
                           </div>
                           <div id="moving-room" class="hidden">Click on an empty square of the level (Escape: cancel)</div>
+                        </div>
+                        <div id="cellar-section" class="d-flex fx-column m-4 p-4 border-grey-1 b-white section hidden">
+                          <div class="h-20">Cellar</div>
+                          <div class="d-flex fx-row">
+                            <div class="fx-grow"><div class="d-flex fx-column"><label>Plan</label><select name="cellar-plan"><option value="item">item room</option><option value="passage">passage between two rooms</option></select></div></div>
+                          </div>
+                          <div class="d-flex fx-row">
+                            <div class="fx-grow"><div class="d-flex fx-column"><label name="cellar-left-label" title="Its stairs lead down here; Link goes back up there">Room of the left ladder</label><select name="cellar-room-0"></select></div></div>
+                            <div class="fx-grow" name="cellar-right"><div class="d-flex fx-column"><label title="The ladder of column 12">Room of the right ladder</label><select name="cellar-room-1"></select></div></div>
+                          </div>
+                          <div class="d-flex fx-row">
+                            <div class="fx-grow"><div class="d-flex fx-column"><label title="Where Link comes out in the room above: the tile">Exit column</label><input type="number" step="1" min="0" max="15" name="cellar-exit-column"></div></div>
+                            <div class="fx-grow"><div class="d-flex fx-column"><label>Exit line</label><input type="number" step="1" min="0" max="10" name="cellar-exit-line"></div></div>
+                          </div>
+                          <div>The item of an item room is the first item of the screen (Item below), on its ledge: column 8, line 5.</div>
+                          <div class="d-flex fx-row">
+                            <button id="move-cellar" title="Then click on an empty square of the level">Move this cellar</button>
+                            <button id="delete-cellar" title="The rooms of its stairs lead down no more">Delete this cellar</button>
+                          </div>
+                          <div id="moving-cellar" class="hidden">Click on an empty square of the level (Escape: cancel)</div>
                         </div>
                         <div class="d-flex fx-column m-4 p-4 border-grey-1 b-white section">
                           <div class="h-20">Character <button id="add-character" data-max="1">Add</button></div>
@@ -439,7 +469,7 @@
                 </div>
             </div>
         </div>
-		<script src="./build/index.js?v=632fb94"></script>
-		<script src="./build/editor.js?v=632fb94"></script>
+		<script src="./build/index.js?v=2f1afb7"></script>
+		<script src="./build/editor.js?v=2f1afb7"></script>
     </body>
 </html>
